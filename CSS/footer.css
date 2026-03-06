@@ -1,0 +1,28 @@
+/* ===================================
+   FOOTER
+   =================================== */
+.footer {
+    background-color: var(--azul-corporativo);
+    padding: 40px 0;
+}
+
+.footer-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer-logo img {
+    height: 150px;
+    opacity: 0.85;
+}
+
+.footer-text {
+    text-align: center;
+}
+
+.footer-text p {
+    color: var(--blanco);
+    font-size: 15px;
+}

@@ -1,0 +1,50 @@
+<!-- Modal Cotiza Aquí -->
+<div id="modalCotiza" class="modal">
+    <div class="modal-content">
+        <span class="modal-close">&times;</span>
+        <h2 class="modal-title">Solicita tu cotización</h2>
+        <p class="modal-subtitle">Déjanos tus datos y nos pondremos en contacto contigo</p>
+
+        <form id="cotizaForm" class="modal-form">
+            <div class="form-group">
+                <label for="modal-empresa">Empresa *</label>
+                <input type="text" id="modal-empresa" name="empresa" required>
+            </div>
+
+            <div class="form-group">
+                <label for="modal-nombre">Nombre completo *</label>
+                <input type="text" id="modal-nombre" name="nombre" required>
+            </div>
+
+            <div class="form-group">
+                <label for="modal-email">Correo electrónico *</label>
+                <input type="email" id="modal-email" name="email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="modal-telefono">Teléfono</label>
+                <input type="tel" id="modal-telefono" name="telefono">
+            </div>
+
+            <div class="form-group">
+                <label for="modal-servicio">Servicio de interés *</label>
+                <select id="modal-servicio" name="servicio" required>
+                    <option value="">Selecciona un servicio</option>
+                    <option value="sistemas-gestion">Sistemas de gestión</option>
+                    <option value="evaluaciones">Evaluaciones e inspecciones</option>
+                    <option value="auditorias">Auditorías</option>
+                    <option value="formacion">Formación empresarial</option>
+                    <option value="talento-humano">Desarrollo del talento humano</option>
+                    <option value="otro">Otro</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="modal-mensaje">Mensaje</label>
+                <textarea id="modal-mensaje" name="mensaje" rows="4"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">Enviar solicitud</button>
+        </form>
+    </div>
+</div>

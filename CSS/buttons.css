@@ -1,0 +1,44 @@
+/* ===================================
+   BOTONES GENERALES
+   =================================== */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 35px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    border: none;
+    font-family: var(--font-texto);
+}
+
+.btn-primary {
+    background-color: var(--amarillo-estrategico);
+    color: var(--blanco);
+}
+
+.btn-primary:hover {
+    background-color: #d9ad14;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(242, 195, 24, 0.4);
+}
+
+.btn-secondary {
+    background-color: var(--azul-corporativo);
+    color: var(--blanco);
+}
+
+.btn-secondary:hover {
+    background-color: #233a62;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(46, 74, 125, 0.4);
+}
+
+.btn-full {
+    width: 100%;
+    justify-content: center;
+}
