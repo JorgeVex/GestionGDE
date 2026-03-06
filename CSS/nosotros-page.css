@@ -1,0 +1,279 @@
+/* ===================================
+   PÁGINA NOSOTROS
+   =================================== */
+
+/* Quiénes somos — grid con imagen */
+.nosotros-page-block {
+    padding: 100px 0;
+    background: var(--blanco);
+}
+
+.nosotros-page-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+}
+
+.nosotros-page-tag {
+    display: inline-block;
+    background: var(--amarillo-estrategico);
+    color: var(--azul-corporativo);
+    font-family: var(--font-titulos);
+    font-weight: 700;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    padding: 5px 14px;
+    border-radius: 20px;
+    margin-bottom: 16px;
+}
+
+.nosotros-page-titulo {
+    font-family: var(--font-titulos);
+    font-size: clamp(28px, 3vw, 40px);
+    font-weight: 700;
+    color: var(--azul-corporativo);
+    margin-bottom: 24px;
+    line-height: 1.2;
+}
+
+.nosotros-page-texto p {
+    font-size: 16px;
+    color: var(--gris-oscuro);
+    line-height: 1.8;
+    margin-bottom: 16px;
+}
+
+.nosotros-page-lista {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+    border-top: 2px solid var(--amarillo-estrategico);
+    padding-top: 20px;
+}
+
+.nosotros-page-lista li {
+    font-size: 15px;
+    color: var(--azul-corporativo);
+    font-weight: 600;
+    font-style: italic;
+    padding: 8px 0 8px 24px;
+    position: relative;
+}
+
+.nosotros-page-lista li::before {
+    content: '→';
+    position: absolute;
+    left: 0;
+    color: var(--amarillo-estrategico);
+}
+
+.nosotros-page-imagen img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 20px 60px rgba(46,74,125,0.2);
+}
+
+/* ===================================
+   MISIÓN Y VISIÓN
+   =================================== */
+.mision-vision-section {
+    padding: 100px 0;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    position: relative;
+}
+
+.mision-vision-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(46, 74, 125, 0.88);
+}
+
+.mision-vision-grid {
+    position: relative;
+    z-index: 2;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.mision-vision-card {
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(242,195,24,0.3);
+    border-top: 4px solid var(--amarillo-estrategico);
+    border-radius: 12px;
+    padding: 40px;
+}
+
+.mv-icon {
+    font-size: 40px;
+    color: var(--amarillo-estrategico);
+    display: block;
+    margin-bottom: 16px;
+}
+
+.mision-vision-card h3 {
+    font-family: var(--font-titulos);
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--blanco);
+    margin-bottom: 16px;
+}
+
+.mision-vision-card p {
+    font-size: 16px;
+    color: rgba(255,255,255,0.85);
+    line-height: 1.8;
+    margin-bottom: 16px;
+}
+
+.mv-tagline {
+    color: var(--amarillo-estrategico) !important;
+    font-weight: 600 !important;
+    font-style: italic;
+    font-size: 15px !important;
+    border-top: 1px solid rgba(242,195,24,0.3);
+    padding-top: 16px;
+    margin-top: 8px;
+}
+
+/* ===================================
+   VALORES
+   =================================== */
+.valores-section {
+    padding: 100px 0;
+    background: var(--gris-claro);
+}
+
+.valores-page-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.valor-page-card {
+    background: var(--blanco);
+    border-radius: 12px;
+    padding: 40px 30px;
+    border-bottom: 4px solid var(--amarillo-estrategico);
+    box-shadow: 0 4px 20px rgba(46,74,125,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.valor-page-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 40px rgba(46,74,125,0.15);
+}
+
+.valor-page-numero {
+    font-family: var(--font-titulos);
+    font-size: 48px;
+    font-weight: 700;
+    color: var(--azul-corporativo);
+    opacity: 0.12;
+    line-height: 1;
+    margin-bottom: -8px;
+}
+
+.valor-page-card h3 {
+    font-family: var(--font-titulos);
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--azul-corporativo);
+    margin-bottom: 12px;
+}
+
+.valor-page-card p {
+    font-size: 15px;
+    color: var(--gris-oscuro);
+    line-height: 1.7;
+}
+
+/* ===================================
+   CERTIFICACIONES
+   =================================== */
+.certificaciones-section {
+    padding: 100px 0;
+    background: var(--blanco);
+    background-size: cover;
+}
+
+.certificaciones-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.certificacion-card {
+    text-align: center;
+    padding: 40px 30px;
+    border: 2px solid rgba(46,74,125,0.1);
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    background: var(--blanco);
+}
+
+.certificacion-card:hover {
+    border-color: var(--amarillo-estrategico);
+    box-shadow: 0 8px 30px rgba(46,74,125,0.12);
+    transform: translateY(-4px);
+}
+
+.cert-logo-placeholder {
+    width: 100px;
+    height: 100px;
+    background: var(--azul-corporativo);
+    color: var(--amarillo-estrategico);
+    font-family: var(--font-titulos);
+    font-weight: 700;
+    font-size: 22px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+}
+
+.cert-logo-pendiente {
+    background: rgba(46,74,125,0.08);
+    color: var(--azul-corporativo);
+    border: 2px dashed rgba(46,74,125,0.3);
+    font-size: 36px;
+}
+
+.cert-nombre {
+    font-family: var(--font-titulos);
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--azul-corporativo);
+    margin-bottom: 8px;
+}
+
+.cert-desc {
+    font-size: 14px;
+    color: var(--gris-oscuro);
+    line-height: 1.5;
+}
+
+.cert-pendiente { opacity: 0.5; }
+
+/* Responsive nosotros page */
+@media (max-width: 1024px) {
+    .valores-page-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 768px) {
+    .nosotros-page-grid { grid-template-columns: 1fr; gap: 40px; }
+    .nosotros-page-imagen { order: -1; }
+    .nosotros-page-imagen img { height: 300px; }
+    .mision-vision-grid { grid-template-columns: 1fr; }
+    .mision-vision-section { background-attachment: scroll; }
+    .valores-page-grid { grid-template-columns: 1fr; }
+}
